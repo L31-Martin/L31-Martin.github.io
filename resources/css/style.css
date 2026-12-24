@@ -17,3 +17,11 @@ p{
   colour: aquamarine;
   font-size: 16;
 }
+.p2{
+ font-size: 21;
+ colour: gray;
+}
+.p3{
+  colour: gray;
+  text-align: right;
+}
