@@ -1,27 +1,27 @@
 body{
-  background-colour: black;
+  background-color: black;
   font-family: verdana;
   text-align: center;
 }
 h1{
-  colour: white;
-  font-size: 50;
+  color: white;
+  font-size: 50px;
   font-weight: normal;
 }
 h2{
-  colour: white;
-  font-size: 42;
+  color: white;
+  font-size: 42px;
   font-weight: 300;
 }
 p{
-  colour: aquamarine;
-  font-size: 16;
+  color: aquamarine;
+  font-size: 16px;
 }
 .p2{
- font-size: 21;
- colour: gray;
+ font-size: 21px;
+ color: gray;
 }
 .p3{
-  colour: gray;
+  color: gray;
   text-align: right;
 }
