@@ -1,1 +1,9 @@
-// TEMP
+body{
+  background-colour: black;
+  font-family: verdana;
+  text-align: center;
+}
+h1{
+  colour: white;
+  font-size: 50;
+}
